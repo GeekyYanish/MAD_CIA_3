@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.TaskManagerApp" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.TaskManagerApp.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFBFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.TaskManagerApp</item>
+    </style>
+
+</resources>
